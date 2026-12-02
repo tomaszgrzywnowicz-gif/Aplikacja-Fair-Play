@@ -44,3 +44,9 @@ Gotowy brief jest w [PROMPT-GEMINI-DEEP-RESEARCH.md](PROMPT-GEMINI-DEEP-RESEARCH
 5. Właściciel podejmuje decyzję o scaleniu. Kod prototypu trafia do osobnego PR, który odsyła do zaakceptowanego badania.
 
 Przed rozpoczęciem sprawdź, czy istnieje zdalna gałąź bazowa oraz czy autor i recenzent mają potrzebne uprawnienia. Współpracownicy korzystają ze swojego dostępu. Raport zawiera wyłącznie dane publiczne. Dostęp do repozytorium i możliwość komentowania lub publikacji PR zależą od konfiguracji danego narzędzia.
+
+## Zatwierdzanie zmian i testy z rodzinami
+
+- Właściciel akceptuje zmiany i sam scala pull requesty. Codex prowadzi realizację: przygotowuje zmiany, uruchamia testy, aktualizuje dokumentację i otwiera lub uzupełnia PR do decyzji właściciela.
+- Rodziny zapraszamy po przygotowaniu i akceptacji prototypu. Najpierw sprawdzamy ścieżkę w obu rolach na przykładowych danych. W teście z rodzinami obserwujemy, czy obie strony samodzielnie przechodzą od ustaleń do startu i rozumieją, kiedy zmiana wymaga ponownej zgody.
+- Claude może wykonać niezależną recenzję, jeśli pozostanie konkretna wątpliwość dotycząca użyteczności, scenariusza testu lub interpretacji wyniku. Gotowe zlecenie jest w [PROMPT-CLAUDE-RECENZJA.md](PROMPT-CLAUDE-RECENZJA.md). Uwagi trafiają do PR prototypu, a Codex je weryfikuje i przygotowuje poprawki w zaakceptowanym zakresie.
