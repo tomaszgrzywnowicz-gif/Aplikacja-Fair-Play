@@ -49,4 +49,6 @@ Przed rozpoczęciem sprawdź, czy istnieje zdalna gałąź bazowa oraz czy autor
 
 - Właściciel akceptuje zmiany i sam scala pull requesty. Codex prowadzi realizację: przygotowuje zmiany, uruchamia testy, aktualizuje dokumentację i otwiera lub uzupełnia PR do decyzji właściciela.
 - Rodziny zapraszamy po przygotowaniu i akceptacji prototypu. Najpierw sprawdzamy ścieżkę w obu rolach na przykładowych danych. W teście z rodzinami obserwujemy, czy obie strony samodzielnie przechodzą od ustaleń do startu i rozumieją, kiedy zmiana wymaga ponownej zgody.
-- Claude może wykonać niezależną recenzję, jeśli pozostanie konkretna wątpliwość dotycząca użyteczności, scenariusza testu lub interpretacji wyniku. Gotowe zlecenie jest w [PROMPT-CLAUDE-RECENZJA.md](PROMPT-CLAUDE-RECENZJA.md). Uwagi trafiają do PR prototypu, a Codex je weryfikuje i przygotowuje poprawki w zaakceptowanym zakresie.
+- Claude jest niezależnym recenzentem prototypu. Jeśli ma dostęp do uruchomienia, testuje oba widoki i dokumentuje wykonane przypadki, wynik oraz kroki odtworzenia. Przy ograniczonym dostępie recenzuje dostępne materiały i oznacza niewykonane testy.
+- Codex odtwarza zgłoszone problemy, przygotowuje poprawki w uzgodnionym zakresie i uruchamia testy ponownie. Właściciel akceptuje zmiany i scala PR. Próby z rodzinami pozostają osobnym etapem.
+- Zlecenie i format recenzji są w [PROMPT-CLAUDE-RECENZJA.md](PROMPT-CLAUDE-RECENZJA.md). Wyniki przekazujemy przez aktywny PR wskazany w zleceniu.
