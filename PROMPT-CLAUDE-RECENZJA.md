@@ -1,6 +1,6 @@
 # Zlecenie dla Claude’a · recenzja prototypu Fair Play
 
-Wykonaj niezależne testy i recenzję prototypu przed sesjami z rodzinami. Wskaż ją w zgłoszeniu do Claude’a. Jeśli pytanie nie zostanie podane, skup się na tym, czy obie strony rozumieją, kiedy zadanie można rozpocząć po zmianie warunków.
+Wykonaj niezależne testy i recenzję prototypu przed sesjami z rodzinami. Jeśli zlecenie zawiera konkretne pytanie, uwzględnij je w recenzji. W pierwszej kolejności sprawdź, czy obie strony rozumieją, kiedy zadanie można rozpocząć po zmianie warunków.
 
 ## Cel i materiały
 

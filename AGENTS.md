@@ -31,6 +31,7 @@ Zapisuj kod, dokumentację i pozostałe materiały projektu w tym repozytorium. 
 | Właściciel projektu | Ustala cel, zakres, priorytety i kryteria sukcesu. Decyduje o dostępie, udostępnieniu briefu, rekrutacji do pilotażu i publikacji. | Zatwierdzone decyzje oraz pytania, które mają rozstrzygnąć badania lub testy. |
 | Codex | Prowadzi prace w repozytorium. Weryfikuje tezy rynkowe istotne dla decyzji, aktualizuje dokumentację, projektuje i wdraża uzgodniony zakres oraz sprawdza go testami. Samodzielnie podejmuje odwracalne decyzje techniczne. | Linki do plików, źródła, wyniki testów, otwarte decyzje i stan zapisu zmian w Git. |
 | Gemini Deep Research | Wyszukuje publiczne źródła, porównuje konkurencję i wskazuje rozbieżności oraz braki w danych na podstawie przekazanego briefu. | Tabelę tez ze źródłami, datami i rynkiem do weryfikacji przez Codexa. |
+| Claude · niezależny tester i recenzent | Testuje wskazaną wersję prototypu w obu rolach na telefonie i desktopie. Ocenia użyteczność i zgodność z ustaleniami. | Recenzję w PR z wynikami, krokami odtworzenia i listą niewykonanych testów. |
 | Rodziny testowe | Rodzic i nastolatek próbują tego samego scenariusza z obu perspektyw. Opisują, co pomaga zacząć na czas, co wymaga przypomnienia i gdzie napotykają trudność. Udział jest dobrowolny. | Obserwacje i opinie, które zapisujemy anonimowo w podsumowaniu testu. |
 
 ## Współpraca Gemini i Codexa przez GitHub
@@ -49,6 +50,6 @@ Przed rozpoczęciem sprawdź, czy istnieje zdalna gałąź bazowa oraz czy autor
 
 - Właściciel akceptuje zmiany i sam scala pull requesty. Codex prowadzi realizację: przygotowuje zmiany, uruchamia testy, aktualizuje dokumentację i otwiera lub uzupełnia PR do decyzji właściciela.
 - Rodziny zapraszamy po przygotowaniu i akceptacji prototypu. Najpierw sprawdzamy ścieżkę w obu rolach na przykładowych danych. W teście z rodzinami obserwujemy, czy obie strony samodzielnie przechodzą od ustaleń do startu i rozumieją, kiedy zmiana wymaga ponownej zgody.
-- Claude jest niezależnym recenzentem prototypu. Jeśli ma dostęp do uruchomienia, testuje oba widoki i dokumentuje wykonane przypadki, wynik oraz kroki odtworzenia. Przy ograniczonym dostępie recenzuje dostępne materiały i oznacza niewykonane testy.
+- Claude jest niezależnym testerem i recenzentem prototypu. Codex przekazuje do recenzji numer PR, testowany commit, instrukcję uruchomienia i kryteria akceptacji. Jeśli ma dostęp do uruchomienia, testuje oba widoki i dokumentuje wykonane przypadki, wynik oraz kroki odtworzenia. Przy ograniczonym dostępie recenzuje dostępne materiały i oznacza niewykonane testy.
 - Codex odtwarza zgłoszone problemy, przygotowuje poprawki w uzgodnionym zakresie i uruchamia testy ponownie. Właściciel akceptuje zmiany i scala PR. Próby z rodzinami pozostają osobnym etapem.
 - Zlecenie i format recenzji są w [PROMPT-CLAUDE-RECENZJA.md](PROMPT-CLAUDE-RECENZJA.md). Wyniki przekazujemy przez aktywny PR wskazany w zleceniu.
